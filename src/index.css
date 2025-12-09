@@ -23,6 +23,24 @@
   }
 }
 
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-20px) translateX(10px);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-30px) translateX(-15px);
+  }
+}
+
 .animate-gradient {
   background-size: 200% 200%;
   animation: gradient 3s ease infinite;
@@ -34,6 +52,63 @@
 
 .animation-delay-2000 {
   animation-delay: 2s;
+}
+
+/* Floating particles */
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: rgba(27, 154, 170, 0.6);
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(27, 154, 170, 0.8);
+}
+
+.particle-1 {
+  top: 20%;
+  left: 15%;
+  animation: float 6s ease-in-out infinite;
+}
+
+.particle-2 {
+  top: 40%;
+  right: 20%;
+  animation: floatSlow 8s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+.particle-3 {
+  bottom: 30%;
+  left: 25%;
+  animation: float 7s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+.particle-4 {
+  top: 60%;
+  right: 30%;
+  animation: floatSlow 9s ease-in-out infinite;
+  animation-delay: 0.5s;
+  width: 3px;
+  height: 3px;
+}
+
+.particle-5 {
+  bottom: 20%;
+  right: 15%;
+  animation: float 5s ease-in-out infinite;
+  animation-delay: 3s;
+  width: 5px;
+  height: 5px;
+}
+
+.particle-6 {
+  top: 35%;
+  left: 40%;
+  animation: floatSlow 10s ease-in-out infinite;
+  animation-delay: 1.5s;
+  width: 3px;
+  height: 3px;
 }
 
 /* Smooth scrolling */
